@@ -10,9 +10,9 @@
 >
 > 两个项目都放在 GitHub：github.com/dby-cc/lujian 和 github.com/dby-cc/font-editor-android。欢迎 star、提 issue，或者直接拿去改。配图按真实功能界面重新绘制，一眼能看到它们各自在解决什么问题。
 
-![路见功能界面](https://dbybk.cc.cd/images/6c17f002-4b45-459b-9455-1e5158e460d8.png)
+![路见功能界面](docs/project-lujian-ui.png)
 
-![字体编辑器功能界面](https://dbybk.cc.cd/images/ac04a805-c272-413c-be98-3ebf70bc9fd5.png)
+![字体编辑器功能界面](docs/project-font-editor-ui.png)
 
 一个单文件的「出门前 30 秒」仪表盘：定位到你所在的城市，把**油价、充电价、天气、路况**摆在一屏里，再顺手给你一句路上的话。
 
